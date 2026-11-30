@@ -51,6 +51,12 @@ del cavallo e le due tracce audio del vecchio sito. I numeri di Business Suite s
 
 ---
 
+## 30/11 — Check del lunedì: tutto a posto, Business Suite non raggiungibile dal Chrome collegato
+
+**Cosa.** Sessione figlia della Direzione, partita in ritardo (Davide, 30/11: «118. a», oggi solo Maurizio). Check alle 19:14-19:15: `controlla-link.py` 23 pagine, 130 risorse, 4 link esterni, nessuno non a posto; ultimo workflow verde il 26/11; certificato valido fino al 14/02/2027. Instagram da sloggato: 152 follower (153 il 26/11), 47 post. Il vecchio `mauriziobertino.com` è passato da `redemptionPeriod` a `pendingDelete` (whois). Nella chat «Liquoo 🏹» dopo il 16/11 solo lavoro SE2.
+**Business Suite.** Nel Chrome collegato il selettore degli account mostra solo il portafoglio «theoddslab»; la ricerca «Spazio Arte» non trova niente. Insight del 26/11 e programmazione del post del 03/12 non letti: chiesto alla principale la strada usata il 25/11.
+**Da fare.** Marketer e reel della settimana: scelte chieste alla principale (Marketer non rilanciato senza dati nuovi, proposta di Claude; reel su *Vecchietto con Coppola* o rinvio al 07/12).
+
 ## 26/11 — Articolo su *Terre rosse* online, dopo il post
 
 **Cosa.** Pubblicato l'articolo del Diario «Dove si trova il paesaggio di Terre rosse» col testo approvato il 25/11 (`aggiungi-articolo.py --opera "Terre rosse"`, collegato al visore di Opere): commit 9b06713 delle 10:47, workflow verde alle 10:48 (due job), pagina a 200. Anteprima a 1280 e 375 px senza sbordi. `controlla-link.py` alle 10:49: 23 pagine, 130 risorse, 4 link esterni, nessuno non a posto. Il Diario ha 15 articoli.
