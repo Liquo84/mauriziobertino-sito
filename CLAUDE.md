@@ -95,3 +95,5 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   Maurizio con la tua»). Sul WhatsApp del Mac il numero è la chat «Liquoo 🏹» (`leggi_chat` su `393314385178`), che è quasi tutta lavoro SE2: foto e
   dati di Maurizio ci arrivano solo se Davide li inoltra. Prima di scrivere «da Maurizio niente di
   nuovo» si chiede a Davide se ha ricevuto qualcosa.
+
+**Esempi delle regole generali:** i casi di questo progetto che hanno fatto nascere le regole del CLAUDE.md generale stanno in `esempi-regole-generali.md`, in questa cartella: all'apertura si leggono dopo questo file.
