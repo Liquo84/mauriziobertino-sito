@@ -1,6 +1,6 @@
 # Blocco 4 delle uscite social — 26 novembre-17 dicembre 2026
 
-Come i blocchi precedenti: qui c'è tutto pronto, **carica Davide a mano** su Meta Business Suite.
+Qui c'è tutto pronto. **Il 14, il 15 e il 16 li ha programmati la principale della Direzione il 07/12** in Meta Business Suite (Davide: «232. ovviamente li programmi tu», per questi tre post).
 Le immagini si rigenerano con `/usr/bin/python3 social/genera-social.py` (stanno in `social/uscite/`,
 non su GitHub). Testi scritti dal copywriter e riletti a freddo da una seconda istanza il 25/11.
 **Stato: testi approvati da Davide il 25/11 («72. A»: approvati parola per parola), uscita alle 10:00 («71. A»).**
@@ -10,7 +10,7 @@ non su GitHub). Testi scritti dal copywriter e riletti a freddo da una seconda i
 | # | Quando | Cosa | Anima | Registro | Foto |
 |---|---|---|---|---|---|
 | 13 | giovedì 26 novembre | Terre rosse | pittura | B (scheda) | solo l'opera |
-| 14 | giovedì 3 dicembre | Vecchietto con Coppola | scultura | A (diretto) | solo l'opera |
+| 14 | martedì 8 dicembre (saltato il 3) | Vecchietto con Coppola | scultura | A (diretto) | solo l'opera |
 | 15 | giovedì 10 dicembre | Gunstock club (mazza a forma di fucile) | nativi | B (scheda) | solo l'opera |
 | 16 | giovedì 17 dicembre | Maurizio al cavalletto su *Vite in pericolo* | pittura | A (diretto) | **con Maurizio** |
 
@@ -24,14 +24,15 @@ Tutti chiudono con `📩 Per info e acquisto` (Davide, 03/11, «3. a»).
 (53 × 3 cm, frassino, «Il Gunstock War Club era l'arma cerimoniale…», letto il 25/11): è un pezzo
 diverso da questo (80 cm, con la lama). Stesso tema, attacco diverso.
 
-**Al 07/12:** il 14 non è uscito il 03/12 e il 15 e il 16 non sono programmati. Proposta di Claude, senza risposta al 07/12:
-14 martedì 08/12 alle 10:00, 15 e 16 nei loro giorni, reel corto di *Tempi remoti* sabato 12/12 alle 13:30.
+**Al 07/12:** il 13 è uscito il 26/11. Il 14, il 15 e il 16 sono in programma su Facebook e Instagram, alle 10:00 dei giorni in tabella.
+Il reel corto di *Tempi remoti* è approvato ma non ancora in programma.
 
 ---
 
-## Reel corto — Tempi remoti · proposto per sabato 12 dicembre, 13:30
+## Reel corto — Tempi remoti · sabato 12 dicembre, 13:30
 
-Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,5 s). **In attesa dell'ok di Davide.**
+Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,5 s). **Video e didascalia approvati da Davide il 07/12
+(«233. a»). Da programmare entro sabato 12/12 alle 13:30, lo fa la principale («241. tu»)**, con l'etichetta IA accesa (`reel/REGOLE.md`).
 
 ### Instagram
 
@@ -102,9 +103,10 @@ Stesso testo, la riga 📩 diventa
 
 ---
 
-## 14 — Vecchietto con Coppola · giovedì 3 dicembre
+## 14 — Vecchietto con Coppola · martedì 8 dicembre
 
-Cartella `uscite/14-scultura-vecchietto-con-coppola/`
+Cartella `uscite/14-scultura-vecchietto-con-coppola/`. Senza misura: il 25 × 59 cm del catalogo non torna con le proporzioni della foto
+(principale della Direzione, 07/12).
 
 ### Instagram
 
@@ -114,7 +116,7 @@ Cartella `uscite/14-scultura-vecchietto-con-coppola/`
 >
 > Al vostro paese ce n'era uno così? Scrivetemelo qui sotto.
 >
-> 📐 Terracotta | 25 × 59 cm
+> 📐 Terracotta
 > 📩 Per info e acquisto: link in bio o messaggio privato
 >
 > #terracotta #scultura #sculpture #coppola #mauriziobertino #artigianatoitaliano #handmade #pezzoUnico #artesalentina #fattoamano

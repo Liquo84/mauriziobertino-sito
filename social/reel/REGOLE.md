@@ -17,3 +17,7 @@ Spostate qui dal `CLAUDE.md` nella manutenzione del 03/11/2026, parola per parol
   dal 26/11/2026 e senza piano a pagamento manca la licenza commerciale (journal di SE2 e di The Odds Lab). Le frasi, la musica e i
   suoni generati fino al 26/11 si possono usare: `SOLO_CACHE = True` in `opera.py` ferma il generatore se una frase andasse pagata.
   Senza voce: `MUTO = True` (esempio in `vite-in-pericolo/`).
+- **Prima di programmare o pubblicare un reel con voce, musica o effetti di ElevenLabs** si accende l'etichetta IA: sul post si vede
+  «Contenuti IA». Meta chiede di dichiarare un audio realistico creato o modificato con l'IA
+  (https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/, aggiornata il 02/12/2026, letta per
+  intero dalla principale della Direzione il 07/12).
