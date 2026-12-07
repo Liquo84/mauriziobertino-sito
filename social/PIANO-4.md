@@ -31,7 +31,7 @@ diverso da questo (80 cm, con la lama). Stesso tema, attacco diverso.
 
 ## Reel corto — Tempi remoti · proposto per sabato 12 dicembre, 13:30
 
-Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,6 s). **In attesa dell'ok di Davide.**
+Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,5 s). **In attesa dell'ok di Davide.**
 
 ### Instagram
 
