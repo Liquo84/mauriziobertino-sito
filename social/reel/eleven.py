@@ -27,6 +27,12 @@ def voci_condivise(**filtri):
     return _get("/v1/shared-voices", **filtri)["voices"]
 
 
+def in_cache(testo, voce, impostazioni=None, modello="eleven_v4"):
+    """Vero se la frase è già stata generata (e pagata) con questa voce e queste impostazioni."""
+    k = hashlib.sha1(json.dumps([voce, modello, testo, impostazioni], sort_keys=True).encode()).hexdigest()[:16]
+    return (CACHE / voce / f"{k}.mp3").exists()
+
+
 def leggi(testo, uscita, voce, modello="eleven_v4", impostazioni=None):
     """Legge il testo con la voce data in un mp3 (dalla cache se c'è). Torna il percorso."""
     chiave_cache = hashlib.sha1(json.dumps([voce, modello, testo, impostazioni], sort_keys=True).encode()).hexdigest()[:16]

@@ -24,6 +24,54 @@ Tutti chiudono con `📩 Per info e acquisto` (Davide, 03/11, «3. a»).
 (53 × 3 cm, frassino, «Il Gunstock War Club era l'arma cerimoniale…», letto il 25/11): è un pezzo
 diverso da questo (80 cm, con la lama). Stesso tema, attacco diverso.
 
+**Al 07/12:** il 14 non è uscito il 03/12 e il 15 e il 16 non sono programmati. Proposta di Claude, senza risposta al 07/12:
+14 martedì 08/12 alle 10:00, 15 e 16 nei loro giorni, reel corto di *Tempi remoti* sabato 12/12 alle 13:30.
+
+---
+
+## Reel corto — Tempi remoti · proposto per sabato 12 dicembre, 13:30
+
+Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,6 s). **In attesa dell'ok di Davide.**
+
+### Instagram
+
+> In tavola ci sono il pane, tre pomodori e un fiasco di vino.
+>
+> Ho voluto rappresentare la vita in famiglia, semplice e povera, di un tempo oramai passato. Il marito è seduto a tavola, la moglie gli tiene le mani sulle spalle. Il bambino è per terra, vicino al camino, e ha occhi solo per il gattino.
+>
+> Il muro dietro l'ho fatto accostando colori puri: verdi, blu, qualche tocco di giallo.
+>
+> Si chiama Tempi remoti. È un pezzo unico, datato 4 dicembre 1997.
+>
+> 📐 Olio su tela | 50 × 40 cm | 1997
+> 📩 Per info e acquisto: link in bio o messaggio privato
+>
+> #pitturaadolio #oilpainting #natale #vitacontadina #gattino #mauriziobertino #arteitaliana #artigianatoitaliano #pezzoUnico #artesalentina #artefigurativa #fattoamano
+
+### Facebook
+
+Stesso testo, la riga 📩 diventa
+`📩 Per info e acquisto: https://artemauriziobertino.com/opere.html o messaggio privato`
+
+---
+
+## Reel di riserva — Vite in pericolo, senza voce · dopo il 17 dicembre
+
+Video `reel/vite-in-pericolo/2026-12-07 Reel prova senza voce - Vite in pericolo.mp4` (25,1 s). **In attesa dell'ok di Davide.**
+
+> Il falco e la lepre si vedono subito. La lucertola molto meno: sta su un sasso, in basso a sinistra.
+>
+> L'ho messa lì, a due passi dalla caccia. Dietro ci sono il grano, i cipressi e un paese con la torre.
+>
+> Il quadro si chiama Vite in pericolo (covid).
+>
+> Pezzo unico, datato 17 aprile 2020.
+>
+> 📐 Olio su tela | 80 × 70 cm | 2020
+> 📩 Per info e acquisto: link in bio o messaggio privato
+>
+> #pitturaadolio #oilpainting #falco #falcon #lepre #wildlifeart #mauriziobertino #arteitaliana #artigianatoitaliano #pezzoUnico #artesalentina #fattoamano
+
 ---
 
 ## 13 — Terre rosse · giovedì 26 novembre

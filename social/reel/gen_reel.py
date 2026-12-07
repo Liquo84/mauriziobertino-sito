@@ -19,6 +19,9 @@ Come è fatto:
 
 Uso:  /usr/bin/python3 gen_reel.py tempi-remoti      (Pillow sta nel Python di sistema)
       /usr/bin/python3 gen_reel.py tempi-remoti --prove   (solo i fotogrammi chiave, niente voce)
+
+Senza voce (dal 07/12): con MUTO = True in opera.py ogni scena dura i suoi "sec" e la frase resta a
+schermo; sotto c'è solo la musica. APERTURA = secondi di dissolvenza dal nero (0 = si parte sul particolare).
 """
 import importlib.util, json, math, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -88,12 +91,12 @@ def fotogramma(base, finestra, sott, alfa_fin=1.0, chiusura=None):
     f.paste(finestra, (0, FIN_Y))
     d = ImageDraw.Draw(f)
     if sott:
-        font = ImageFont.truetype(SERIF, 50)
+        font = ImageFont.truetype(SERIF, CORPO)
         righe = a_capo(sott, font, W - 2 * 90, d)
         y = FIN_Y + FIN_H + 70
         for r in righe:
             d.text((W / 2, y), r, font=font, fill=(240, 234, 226), anchor="ma")
-            y += 66
+            y += int(CORPO * 1.32)
     if chiusura:
         # cartello finale: titolo, autore e anno, sito (dissolvenza da 0 a 1)
         a = chiusura
@@ -109,6 +112,7 @@ def fotogramma(base, finestra, sott, alfa_fin=1.0, chiusura=None):
 
 
 chiusura_testo = ("", "")
+CORPO = 50                                     # corpo delle frasi a schermo
 
 
 def durata(file):
@@ -117,12 +121,14 @@ def durata(file):
 
 
 def main():
-    global chiusura_testo
+    global chiusura_testo, CORPO, FINALE
     cartella = sys.argv[1]
     op = carica(cartella)
     dove = os.path.join(QUI, cartella)
     c, m, (iw, ih) = tela(op.FOTO)
     chiusura_testo = op.CHIUSURA
+    CORPO = getattr(op, "CORPO", CORPO)
+    FINALE = getattr(op, "FINALE", FINALE)
     base = Image.new("RGB", (W, H), FONDO)
 
     if "--prove" in sys.argv:
@@ -131,12 +137,21 @@ def main():
                 fotogramma(base, ritaglio(c, m, r), s.get("sott", s["voce"])).save(os.path.join(dove, f"prova-{i:02d}{k}.jpg"), quality=80)
         print("fotogrammi di prova in", dove); return
 
-    import eleven
+    muto = getattr(op, "MUTO", False)
+    apertura = getattr(op, "APERTURA", 0.6)
+    pausa = 0.15 if muto else PAUSA
+    if not muto:
+        import eleven
     tmp = tempfile.mkdtemp()
     # 1. voce, una frase per scena
-    tempi, t = [], 0.6
+    tempi, t = [], apertura
     for i, s in enumerate(op.SCENE, 1):
+        if muto:
+            tempi.append((t, t + s["sec"], None)); t += s["sec"] + pausa
+            continue
         mp3 = os.path.join(tmp, f"v{i:02d}.mp3")
+        if getattr(op, "SOLO_CACHE", False) and not eleven.in_cache(s["voce"], op.VOCE, op.IMPOSTAZIONI):
+            sys.exit(f"frase non in cache, sarebbe a pagamento: {s['voce']}")
         eleven.leggi(s["voce"], mp3, op.VOCE, impostazioni=op.IMPOSTAZIONI)
         d = durata(mp3)
         tempi.append((t, t + d, mp3)); t += d + PAUSA
@@ -171,7 +186,7 @@ def main():
         if i >= da:
             sott = ""
             chiusura = min(1, max(0, (tt - tempi[da][0] + 0.3) / 0.8))
-        alfa = min(1, tt / 0.6)                       # apertura dal nero
+        alfa = min(1, tt / apertura) if apertura else 1                       # apertura dal nero
         f = fotogramma(base, ritaglio(c, m, r), sott, alfa_fin=1, chiusura=chiusura)
         if alfa < 1:
             f = Image.blend(Image.new("RGB", f.size, (0, 0, 0)), f, alfa)
@@ -179,6 +194,14 @@ def main():
             f = Image.blend(f, cartello_logo, morbido((tt - t_logo) / DISSOLVENZA))
         proc.stdin.write(f.tobytes())
     proc.stdin.close(); proc.wait()
+
+    if muto:                                          # solo musica (già generata), poi fine
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(tmp, "video.mp4"),
+                        "-ss", str(getattr(op, "MUSICA_DA", 0)), "-i", op.MUSICA, "-af",
+                        f"volume={op.VOL_MUSICA},afade=t=in:d=0.3,afade=t=out:st={fine-2.5:.2f}:d=2.5",
+                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                        "-t", f"{fine:.2f}", op.USCITA], check=True)
+        print(op.USCITA, f"{fine:.1f} s, senza voce"); return
 
     # 3. audio: voce alle sue posizioni, musica sotto, effetti
     entrate, filtri = ["-i", os.path.join(tmp, "video.mp4")], []

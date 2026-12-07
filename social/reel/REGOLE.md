@@ -13,3 +13,7 @@ Spostate qui dal `CLAUDE.md` nella manutenzione del 03/11/2026, parola per parol
   il repository è pubblico. **Il reel finisce con una dissolvenza sul logo di Maurizio**, su fondo
   chiaro (Davide, 28/10: «alla fine: transizione e farei vedere il logo»). Musica di ElevenLabs anche
   sulla pagina di Maurizio: «Ovviamente, il piano va bene anche per Maurizio» (Davide, 28/10).
+- **Prima di generare una voce nuova con ElevenLabs** si controlla che ci sia un piano a pagamento attivo: il Creator è annullato
+  dal 26/11/2026 e senza piano a pagamento manca la licenza commerciale (journal di SE2 e di The Odds Lab). Le frasi, la musica e i
+  suoni generati fino al 26/11 si possono usare: `SOLO_CACHE = True` in `opera.py` ferma il generatore se una frase andasse pagata.
+  Senza voce: `MUTO = True` (esempio in `vite-in-pericolo/`).
