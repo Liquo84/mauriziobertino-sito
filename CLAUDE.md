@@ -19,7 +19,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
 - **Niente framework, niente CMS, niente database.** Il valore di questa ricostruzione è che resta un insieme di file.
 - **Le foto originali stanno in un repository privato separato**, non in questo.
 - **Tutte le opere sono in vendita** (Davide, 03/11: «Tutto è in vendita») **e sono tutte pezzi unici** (Davide, 16/11: «a, sono tutti pezzi unici»): nei testi si può scrivere «pezzo unico» di qualunque opera.
-- **I testi pubblici sono concordati con Maurizio.** Non riscriverli di iniziativa: si propongono le modifiche e si aspetta l'ok. **Fanno eccezione gli articoli del Diario**: l'autore è Maurizio («può essere Maurizio senza problemi») e li approva Davide: «Gli articoli li approvo io» (Davide, 16/11). Il blog, strada A, e il design sono in `design-blog-diario-2026-11-16.md`; non si scrive codice né si pubblica prima del suo sì sul design.
+- **I testi pubblici sono concordati con Maurizio.** Non riscriverli di iniziativa: si propongono le modifiche e si aspetta l'ok. **Fanno eccezione gli articoli del Diario**: l'autore è Maurizio («può essere Maurizio senza problemi») e li approva Davide: «Gli articoli li approvo io» (Davide, 16/11). Il design del blog è in `design-blog-diario-2026-11-16.md`.
 - **I titoli delle opere sono di Maurizio.** Non si ribattezzano, non si traducono, non si "puliscono". Se un titolo manca si usa **"Senza titolo"**, convenzione già in uso nel catalogo, mai un titolo inventato. Vale anche per i termini scomodi ("mazza da guerra"): decisione presa il 30/08, non riaprirla.
 
 ## Dove stanno le cose
@@ -45,8 +45,8 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
 - **File nuovi:** Le foto nuove di un'opera vanno in `immagini/` con un nome che dice l'opera (`cavallo-rampante-fronte.jpg`). Se non è ancora chiaro a quale opera appartengono, passano da `immagini/da-catalogare/`. Quelle mandate su WhatsApp si rinominano quando entrano. I nomi `img_…` di WordPress restano come sono. I documenti del sito vanno in `documenti/` come `AAAA-MM-GG <tipo> <fornitore> <numero>.pdf`.
 
 ## Come lavoriamo qui
-- Il diario è in `JOURNAL.md`: leggilo in apertura, scrivi le decisioni quando le prendi. Una regola o una procedura da riusare si scrive qui nello stesso turno in cui nasce; se il messaggio di Davide contiene una domanda, prima la risposta in chat, poi i file (regola 30 generale).
-- **Soglia di questo CLAUDE.md: 98 righe**, quelle rimaste dopo la manutenzione del 29/10 (Davide: «la soglia è ok»). Oltre, la manutenzione si chiede in chiusura.
+- Il diario è in `JOURNAL.md`: leggilo in apertura, scrivi le decisioni quando le prendi. Una regola o una procedura da riusare si scrive qui nello stesso turno in cui nasce (in una sessione figlia della Direzione, una riga che nasce da un messaggio della principale non la scrivi tu: le mandi il Prima/Dopo esatto, diario-progetto, Modalità 2); se il messaggio di Davide contiene una domanda, prima la risposta in chat, poi i file (regola 30 generale).
+- **Soglia di questo CLAUDE.md: 98 righe**, quelle rimaste dopo la manutenzione del 29/10 (Davide: «la soglia è ok»). Oltre, la manutenzione la fa Claude in chiusura, senza chiederla (Davide, 13/11: «la manutenzione falla sempre tu»).
 - Le nuove opere si aggiungono con `aggiungi-opera.py`, non a mano nell'HTML; gli articoli del Diario con `_backup-wp/aggiungi-articolo.py` (testo approvato in un file, `--opera` col titolo esatto dell'opera nel catalogo: collega l'articolo al visore di Opere; istruzioni in testa allo script).
 - **Prima di aggiungere un'opera si cerca il titolo in `_catalogo.json`.** Vale anche quando
   Maurizio la manda come se fosse nuova: spesso sono foto migliori di un'opera già pubblicata,
@@ -84,11 +84,9 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
 - **Il consuntivo di ogni blocco social si mette in calendario prima del blocco successivo**, il
   lunedì prima: si leggono i numeri e si prepara il blocco nuovo (01/09).
 - **I dati social si leggono così:** per Instagram si lancia `python3 -u ~/Desktop/Direzione/piattaforma/social/leggi_pagina.py maurizio`
-  (dal 07/12, sola lettura dalle API di Meta) e si apre il `.md` che scrive in `~/Desktop/Direzione/dati/social/maurizio/`:
-  follower, visualizzazioni, copertura e interazioni del profilo, e i numeri di ogni post e reel degli ultimi 90 giorni. Le storie e la
-  pagina Facebook lì non ci sono: si leggono in Meta Business Suite (Insight → Contenuti), nel Chrome collegato, in sola lettura (esempio:
-  `social/2026-11-25 Meta Business Suite contenuti 28-10 24-11.md`). Dal 31/10 Facebook non dà più la copertura: le persone sono «Account
-  che hanno visualizzato».
+  (sola lettura) e si apre il `.md` che scrive in `~/Desktop/Direzione/dati/social/maurizio/`: profilo, e post e reel degli ultimi 90 giorni.
+  Storie e pagina Facebook si leggono in Meta Business Suite (Insight → Contenuti), nel Chrome collegato, in sola lettura
+  (esempio: `social/2026-12-07 Meta Business Suite contenuti 09-11 06-12.md`). Dal 31/10 Facebook non dà più la copertura: le persone sono «Account che hanno visualizzato».
 - **Il WhatsApp del sito (331 438 5178, `genera.py`) è il numero di Davide, ed è voluto**: «Maurizio
   è molto poco tecnologico, quindi l'abbiamo messo appositamente» (Davide, 28/10). **Dal 03/11 anche la
   mail dei Contatti è di Davide** (`davide.liquori12@gmail.com`; Davide, «a» a «sostituisco la mail di
