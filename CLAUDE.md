@@ -83,11 +83,11 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   le frasi segnate «da confermare» nel piano, e le verifica Davide (30/08).
 - **Il consuntivo di ogni blocco social si mette in calendario prima del blocco successivo**, il
   lunedì prima: si leggono i numeri e si prepara il blocco nuovo (01/09).
-- **I dati social si leggono così:** da sloggato Instagram dà follower e numero di post nel meta
-  `og:description` del profilo, Facebook solo l'ultimo post. Copertura, interazioni e clic stanno
-  solo in Meta Business Suite (Insight → Contenuti). Dal 25/11 li legge Claude nel Chrome collegato,
-  in sola lettura (regola 5 generale; lettura del 25/11 in `social/2026-11-25 Meta Business Suite
-  contenuti 28-10 24-11.md`). Dal 31/10 Facebook non dà più la copertura: le persone sono «Account
+- **I dati social si leggono così:** per Instagram si lancia `python3 -u ~/Desktop/Direzione/piattaforma/social/leggi_pagina.py maurizio`
+  (dal 07/12, sola lettura dalle API di Meta) e si apre il `.md` che scrive in `~/Desktop/Direzione/dati/social/maurizio/`:
+  follower, visualizzazioni, copertura e interazioni del profilo, e i numeri di ogni post e reel degli ultimi 90 giorni. Le storie e la
+  pagina Facebook lì non ci sono: si leggono in Meta Business Suite (Insight → Contenuti), nel Chrome collegato, in sola lettura (esempio:
+  `social/2026-11-25 Meta Business Suite contenuti 28-10 24-11.md`). Dal 31/10 Facebook non dà più la copertura: le persone sono «Account
   che hanno visualizzato».
 - **Il WhatsApp del sito (331 438 5178, `genera.py`) è il numero di Davide, ed è voluto**: «Maurizio
   è molto poco tecnologico, quindi l'abbiamo messo appositamente» (Davide, 28/10). **Dal 03/11 anche la
