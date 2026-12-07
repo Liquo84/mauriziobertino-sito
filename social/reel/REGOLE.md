@@ -18,6 +18,8 @@ Spostate qui dal `CLAUDE.md` nella manutenzione del 03/11/2026, parola per parol
   suoni generati fino al 26/11 si possono usare: `SOLO_CACHE = True` in `opera.py` ferma il generatore se una frase andasse pagata.
   Senza voce: `MUTO = True` (esempio in `vite-in-pericolo/`).
 - **Prima di programmare o pubblicare un reel con voce, musica o effetti di ElevenLabs** si accende l'etichetta IA: sul post si vede
-  «Contenuti IA». Meta chiede di dichiarare un audio realistico creato o modificato con l'IA
-  (https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/, aggiornata il 02/12/2026, letta per
-  intero dalla principale della Direzione il 07/12).
+  «Contenuti IA». Vale anche per un reel senza voce, con la sola musica di ElevenLabs. Meta chiede di dichiarare un audio realistico creato o
+  modificato con l'IA, e fra gli esempi della guida di Instagram c'è «Una canzone generata dall'IA». Un contenuto senza l'etichetta richiesta
+  non viene consigliato a chi non segue il profilo. Nell'app: mentre si crea il reel, «Aggiungi etichetta IA». Fonti lette il 07/12:
+  https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/ (aggiornata il 02/12/2026) e
+  https://help.instagram.com/761121959519495 (versione per iPhone).

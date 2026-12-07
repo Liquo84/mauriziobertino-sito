@@ -3,7 +3,8 @@
 Qui c'è tutto pronto. **Il 14, il 15 e il 16 li ha programmati la principale della Direzione il 07/12** in Meta Business Suite (Davide: «232. ovviamente li programmi tu», per questi tre post).
 Le immagini si rigenerano con `/usr/bin/python3 social/genera-social.py` (stanno in `social/uscite/`,
 non su GitHub). Testi scritti dal copywriter e riletti a freddo da una seconda istanza il 25/11.
-**Stato: testi approvati da Davide il 25/11 («72. A»: approvati parola per parola), uscita alle 10:00 («71. A»).**
+**Stato: testi approvati da Davide il 25/11 («72. A»: approvati parola per parola), uscita alle 10:00 («71. A»).** Dopo l'approvazione è
+cambiata solo la riga 📐 del 14, senza la misura (principale della Direzione, 07/12).
 
 ## Calendario
 
