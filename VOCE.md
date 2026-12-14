@@ -56,6 +56,8 @@ comprare un pezzo unico. Non sono critici d'arte.
 | *Mah-to-toh-pa* (2004, china) riprende il ritratto di Mató-Tópe di Karl Bodmer (1834): non è inventato | confronto fatto il 08/10/2026 |
 | Primo premio «Fare Naif Oggi» a Lerici | `sito/biografia.html` |
 | Tutte le opere sono pezzi unici: «a, sono tutti pezzi unici» | Davide, 16/11/2026 |
+| Sul rilievo *Testa indiano* sono incisi la firma con «2022» e «CODA DI FERRO 1913» | foto `sito/img/full/testa-indiano.jpg`, 14/12/2026 |
+| Chief Iron Tail («Coda di Ferro») fu uno dei tre nativi che posarono per James Earle Fraser per il 5 centesimi americano del 1913 (Buffalo Nickel), con Big Tree e Two Moons | https://www.usmint.gov/learn/coins-and-medals/commemorative-coins/american-buffalo, letta il 14/12/2026 |
 | Tutte le opere sono in vendita, *Testa di bisonte* compresa: «Tutto è in vendita» e, sul bisonte, «2. a» («È in vendita anche lei»). Il suo articolo la dice ancora «della mia collezione privata» fino al 03/11, poi tolto (Davide, «2. a») | Davide, 03/11/2026 |
 
 **Fatti mancanti (segnaposto in uso):** nessuno al 03/11/2026.

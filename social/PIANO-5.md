@@ -69,11 +69,11 @@ Per ogni opera serve anche l'articolo del Diario (Davide, 25/11, «82. B»): non
 
 ## Frasi da confermare del copywriter: 14
 
-Una domanda (le righe 3 e 12 sono la stessa: cosa sono «Coda di Ferro» e «1913»), le altre verificate o decise dalla regia.
+Una domanda (le righe 3 e 12 sono la stessa: la storia di «Coda di Ferro» nel post), le altre verificate o decise dalla regia.
 
 1. Anno 2022 del rilievo: verificato, inciso accanto alla firma.
 2. «Un tondo di 28,5 centimetri»: tenuto, il catalogo dà 28,5 × 28,5 e il pezzo è tondo.
-3. Cosa vogliono dire «Coda di Ferro» e «1913»: **domanda** (senza risposta il post dice solo cosa c'è inciso).
+3. Cosa vogliono dire «Coda di Ferro» e «1913»: verificato, Chief Iron Tail («Coda di Ferro») fu uno dei tre nativi che posarono per James Earle Fraser per il 5 centesimi americano del 1913 (Buffalo Nickel), con Big Tree e Two Moons (https://www.usmint.gov/learn/coins-and-medals/commemorative-coins/american-buffalo). **Domanda**: aggiungerlo al post.
 4. «Bassorilievo»: tenuto, si vede nella foto.
 5. Riga di auguri del 24/12: tenuta, Davide la vede nel testo.
 6. Dieci hashtag nel post del 31/12: come i post approvati del blocco 4.
@@ -82,6 +82,6 @@ Una domanda (le righe 3 e 12 sono la stessa: cosa sono «Coda di Ferro» e «191
 9. «Voi cosa vi augurate?»: tenuta, invito come in altri post del registro diretto.
 10. 2022 e misura del tondo: come le righe 1 e 2.
 11. «CODA DI FERRO»: verificata ingrandendo la foto.
-12. Storia di Coda di Ferro (ipotesi del revisore: la moneta americana del 1913): fuori dal testo, le pagine di Zecca USA e Smithsonian rifiutano la lettura. **Domanda**, riga 3.
+12. Storia di Coda di Ferro (la moneta americana del 1913, proposta dal revisore): verificata nel Chrome collegato, per ora fuori dal testo. Vedi riga 3.
 13. «Un uomo vestito di rosso» per il revisore: come la riga 8.
 14. Chiusura del 24/12 uguale a quella di Terre rosse: riga del titolo e della data variata.
