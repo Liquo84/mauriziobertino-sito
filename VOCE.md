@@ -66,6 +66,7 @@ comprare un pezzo unico. Non sono critici d'arte.
 - I testi del sito sono concordati con Maurizio: si propongono, lui approva. **Eccezione, gli articoli del Diario**: autore Maurizio, in prima persona, li approva Davide («Gli articoli li approvo io», Davide, 16/11/2026).
 - I titoli delle opere sono suoi e non si toccano.
 - Didascalie social: le approva Davide (CLAUDE.md del progetto).
+- Prima di mandare un testo che dice cosa si vede in un'opera, la foto si ingrandisce e ogni frase si legge accanto al ritaglio, in particolare quelle con «non», «tutti», «nessuno» (14/12/2026: «Gli alberi non hanno una foglia» con un albero verde nel quadro, passata da due copywriter).
 - Collaudo alla cieca: Davide ha detto sì (08/10/2026) per la prima riscrittura di una pagina intera.
 
 ## Correzioni di Davide
