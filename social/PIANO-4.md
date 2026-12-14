@@ -25,15 +25,15 @@ Tutti chiudono con `📩 Per info e acquisto` (Davide, 03/11, «3. a»).
 (53 × 3 cm, frassino, «Il Gunstock War Club era l'arma cerimoniale…», letto il 25/11): è un pezzo
 diverso da questo (80 cm, con la lama). Stesso tema, attacco diverso.
 
-**Al 07/12:** il 13 è uscito il 26/11. Il 14, il 15 e il 16 sono in programma su Facebook e Instagram, alle 10:00 dei giorni in tabella.
-Il reel corto di *Tempi remoti* è approvato ma non ancora in programma.
+**Al 14/12:** il 13, il 14 e il 15 sono usciti; il 16 è in programma su Facebook e Instagram per il 17/12 alle 10:00, senza storia.
+Il reel corto di *Tempi remoti* è uscito su Instagram il 12/12 alle 13:30; su Facebook no.
 
 ---
 
 ## Reel corto — Tempi remoti · sabato 12 dicembre, 13:30
 
 Video `reel/tempi-remoti-corto/2026-12-07 Reel corto - Tempi remoti.mp4` (20,5 s). **Video e didascalia approvati da Davide il 07/12
-(«233. a»). Da programmare entro sabato 12/12 alle 13:30, lo fa la principale («241. tu»)**, con l'etichetta IA accesa (`reel/REGOLE.md`).
+(«233. a»). Uscito su Instagram il 12/12 alle 13:30 dalla VPS, con l'etichetta IA; su Facebook non pubblicato** (journal, voce del 14/12).
 
 ### Instagram
 
