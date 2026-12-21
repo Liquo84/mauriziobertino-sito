@@ -54,7 +54,7 @@ Per ogni opera serve anche l'articolo del Diario (Davide, 25/11, «82. B»): non
 
 > Per la moneta americana da 5 centesimi del 1913, il Buffalo Nickel, posarono per James Earle Fraser tre nativi: Chief Big Tree, Chief Two Moons e Chief Iron Tail. In italiano, Coda di Ferro.
 >
-> Sul bordo di questo tondo, in basso, ci sono due scritte incise nella terracotta. A sinistra c'è la mia firma, con l'anno: 2022. A destra le parole CODA DI FERRO e il numero 1913.
+> In basso, su questo tondo, ci sono due scritte incise nella terracotta. A sinistra c'è la mia firma, con l'anno: 2022. A destra le parole CODA DI FERRO e il numero 1913.
 >
 > In mezzo, la testa di profilo: le rughe intorno all'occhio e sulla guancia, i capelli tirati indietro a ciocche sottili, la treccia fasciata, due penne dietro la nuca. Il fondo intorno l'ho segnato a piccoli tagli, uno accanto all'altro.
 >
