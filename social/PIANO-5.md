@@ -20,7 +20,7 @@ Per ogni opera serve anche l'articolo del Diario (Davide, 25/11, «82. B»): non
 
 > A sinistra c'è una fila di alberi spogli. L'erba sotto, invece, è verde.
 >
-> I tronchi salgono lungo la collina, e ai loro piedi c'è un ceppo tagliato. Sulla strada di terra un uomo, rosso sopra e scuro sotto, cammina di spalle verso le colline blu. Più avanti, oltre la strada, c'è un albero verde, e sul fondo altri alberi, piccoli e in fila. A destra, da solo, un albero spezzato.
+> I tronchi salgono lungo la collina, e ai loro piedi c'è un ceppo tagliato. Sulla strada di terra un uomo, rosso sopra e scuro sotto, cammina di spalle verso le colline blu. Più avanti, oltre la strada, c'è un albero verde, e sul fondo altri alberi, piccoli e in fila. A destra, nel prato, un albero spezzato.
 >
 > In cielo ci sono nuvole grandi, grigie e bianche. Sotto ci passano pochi uccelli.
 >
