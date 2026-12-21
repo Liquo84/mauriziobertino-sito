@@ -69,7 +69,7 @@ del cavallo e le due tracce audio del vecchio sito. I numeri di Business Suite s
 - Giovedì 24/12: `cd ~/Desktop/mauriziobertino-sito/_backup-wp && /opt/homebrew/bin/python3 aggiungi-articolo.py ../articoli-pronti/2026-12-24-presenze-silenziose.txt --titolo "Presenze silenziose: un uomo di spalle sulla strada di terra" --cover senza-titolo-viale-alberi.jpg --data 2026-12-24 --opera "Presenze silenziose"`
 - Giovedì 31/12: `cd ~/Desktop/mauriziobertino-sito/_backup-wp && /opt/homebrew/bin/python3 aggiungi-articolo.py ../articoli-pronti/2026-12-31-alba-sulla-palude.txt --titolo "L'alba sulla palude, dipinta su iuta" --cover alba-sulla-palude.jpg --data 2026-12-31 --opera "L’alba sulla palude"` (l'apostrofo di `--opera` è quello tipografico, come nel catalogo)
 - Giovedì 07/01/2027: `cd ~/Desktop/mauriziobertino-sito/_backup-wp && /opt/homebrew/bin/python3 aggiungi-articolo.py ../articoli-pronti/2027-01-07-testa-indiano.txt --titolo "Coda di Ferro, 1913: il nome inciso sulla Testa indiano" --cover testa-indiano.jpg --data 2027-01-07 --opera "Testa indiano"`
-**Da fare.** Il giovedì lancia la sessione (o Davide scrive «pubblica l'articolo del giorno»): non riparto da sola. Alla pubblicazione l'articolo esce dopo il post che lo cita; il post rimanda alla pagina Opere, non all'articolo.
+**Da fare.** Il giovedì lancia la sessione (o Davide scrive «pubblica l'articolo del giorno»): non riparto da sola.
 
 ## 21/12 — Check del lunedì e consuntivo del blocco 4
 
