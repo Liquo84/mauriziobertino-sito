@@ -77,8 +77,12 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   una chiesa di campagna, «noci o castagne» per quelli che Maurizio chiama pomodori. **Prima di mandare a Davide per l'ok un post o un articolo già scritto** (il piano di un blocco preparato in un'altra sessione, anche quando la richiesta è solo «rileggili»), le frasi che dicono cosa si vede si rileggono sui ritagli ingranditi della foto (`magick <foto> -crop 2x2@`, più un ritaglio per ogni scritta), come al passo 7 della skill copywriter: per prime quelle con «non», «solo», «da solo», «tutti», e ogni posizione («sul bordo», «a destra»). Il catalogo controlla misure e anni, non la foto (21/12: «da solo» e «sul bordo di questo tondo», approvati con «609. a» e corretti dopo).
 - **Restano da confermare volta per volta**, e non si fanno mai di iniziativa: cancellare
   contenuti, toccare il dominio, scrivere a Maurizio, pubblicare sui social a suo nome.
-- **Sui social non si pubblica mai da qui.** Claude prepara immagini e didascalie, Davide le approva
-  e le carica a mano. **Le didascalie social non passano da Maurizio, le approva Davide** (01/09): la
+- **Sui social Claude non pubblica né programma senza l'ok di Davide su quel testo** (Davide, 22/12:
+  «617. b»). Il 21/12 l'ok riferito dalla principale («609. a», «Sì, tutti e tre: li programmiamo noi»)
+  non è bastato: il controllo automatico ha fermato il clic «Programma», e quel clic non si rifà. In quel
+  caso Claude prepara i pezzi (immagini col nome datato nella cartella delle note, testo per Facebook e
+  per Instagram, data e ora) e Davide li programma con Muse, come per il blocco 5 (22/12: «612. b»).
+  **Le didascalie social non passano da Maurizio, le approva Davide** (01/09): la
   regola dei testi concordati con Maurizio vale per i testi del sito. Con Maurizio si verificano solo
   le frasi segnate «da confermare» nel piano, e le verifica Davide (30/08).
 - **Il consuntivo di ogni blocco social si mette in calendario prima del blocco successivo**, il
