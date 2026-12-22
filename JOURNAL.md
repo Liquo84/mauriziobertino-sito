@@ -61,7 +61,7 @@ del cavallo e le due tracce audio del vecchio sito. I numeri di Business Suite s
 ## 22/12 — Blocco 5: i tre post li programma Davide con Muse
 
 **Cosa.** Davide ha scelto «612. b» (riferito dalla principale il 22/12): i post del 24/12, 31/12 e 07/01 alle 10:00, su Facebook (Spazio Arte Bertino) e Instagram (@mauriziobertino_arte), li programma lui con Muse. Claude non programma niente e non preme «Programma». Il 21/12 il clic su «Programma» era stato fermato dal controllo automatico; la scheda di Facebook con il post del 24/12, compilata, non serve più.
-**Perché.** Come per il reel di *Tempi remoti* su Facebook (29/12): Davide preferisce Muse a fare passare le programmazioni da Claude nel Chrome.
+**Perché.** Il motivo non l'ha detto (la principale ha riferito solo «612. b»). Per il reel del 29/12 aveva già scelto Muse: «attualmente non ho voglia di fare tutte queste cose».
 **Preparato per lui.** Nella cartella delle note condivise, `maurizio-2112/`: per ogni uscita (`2026-12-24 Post Presenze silenziose`, `2026-12-31 Post Alba sulla palude`, `2027-01-07 Post Testa indiano`) l'immagine verticale 1080×1350 approvata con «609. a» e due testi, per Instagram e per Facebook, presi parola per parola da `social/PIANO-5.md` con le due correzioni già dentro (24/12 «A destra, nel prato, un albero spezzato»; 07/01 «In basso, su questo tondo, ci sono due scritte incise nella terracotta»). I due testi differiscono solo per la riga 📩: Instagram «link in bio o messaggio privato», Facebook il link `https://artemauriziobertino.com/opere.html` (`PIANO-5.md`, calendario).
 **Esito.** Da scrivere dopo le uscite.
 
