@@ -74,7 +74,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   Regola del 01/09.
 - **Nella regia al copywriter (post, reel) un oggetto della foto si nomina solo se si riconosce di sicuro**;
   nel dubbio si descrive per forma e colore. 28/10, due volte: «masseria» per un edificio che può essere
-  una chiesa di campagna, «noci o castagne» per quelli che Maurizio chiama pomodori.
+  una chiesa di campagna, «noci o castagne» per quelli che Maurizio chiama pomodori. **Prima di mandare a Davide per l'ok un post o un articolo già scritto** (il piano di un blocco preparato in un'altra sessione, anche quando la richiesta è solo «rileggili»), le frasi che dicono cosa si vede si rileggono sui ritagli ingranditi della foto (`magick <foto> -crop 2x2@`, più un ritaglio per ogni scritta), come al passo 7 della skill copywriter: per prime quelle con «non», «solo», «da solo», «tutti», e ogni posizione («sul bordo», «a destra»). Il catalogo controlla misure e anni, non la foto (21/12: «da solo» e «sul bordo di questo tondo», approvati con «609. a» e corretti dopo).
 - **Restano da confermare volta per volta**, e non si fanno mai di iniziativa: cancellare
   contenuti, toccare il dominio, scrivere a Maurizio, pubblicare sui social a suo nome.
 - **Sui social non si pubblica mai da qui.** Claude prepara immagini e didascalie, Davide le approva
@@ -87,6 +87,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   (sola lettura) e si apre il `.md` che scrive in `~/Desktop/Direzione/dati/social/maurizio/`: profilo, e post e reel degli ultimi 90 giorni.
   Storie e pagina Facebook si leggono in Meta Business Suite (Insight → Contenuti), nel Chrome collegato, in sola lettura
   (esempio: `social/2026-12-07 Meta Business Suite contenuti 09-11 06-12.md`). Dal 31/10 Facebook non dà più la copertura: le persone sono «Account che hanno visualizzato».
+  **Prima di aprire Business Suite per programmare un post con foto** si legge per intero `~/.claude/projects/-Users-davideliquori/memory/meta-business-suite-foto-dal-chrome.md` (memoria di ~: da questa cartella non si carica). Business Suite non accetta `file_upload`, il riquadro della Pagina su facebook.com sì (21/12: post bloccati su Business Suite finché la principale non ha indicato il file).
 - **Il WhatsApp del sito (331 438 5178, `genera.py`) è il numero di Davide, ed è voluto**: «Maurizio
   è molto poco tecnologico, quindi l'abbiamo messo appositamente» (Davide, 28/10). **Dal 03/11 anche la
   mail dei Contatti è di Davide** (`davide.liquori12@gmail.com`; Davide, «a» a «sostituisco la mail di
