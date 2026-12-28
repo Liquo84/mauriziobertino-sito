@@ -27,7 +27,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
 - `immagini/` — immagini di lavorazione, fuori dal sito pubblicato.
 - `_backup-wp/` — **l'esportazione WordPress è archivio storico: si consulta, non si modifica e non si
   pubblica**; gli script e il catalogo invece si modificano. `genera.py` costruisce il sito da `_catalogo.json`
-  ed è quello che si lancia dopo ogni modifica; `aggiungi-opera.py` inserisce una nuova opera
+  e va lanciato dopo ogni modifica. **Prima di scrivere una modifica che per andare online chiede di rigenerare il sito**, si sa che `cc-plugin-privacy` ha rifiutato il lancio di `genera.py` da una sessione di Claude (25/11, 14/12, 28/12) e che l'eccezione della regola 9 generale copre Read ed Edit, non la generazione: lo si scrive a Davide (in una figlia, alla principale) prima di cominciare. Dopo un rifiuto ci si ferma e si riporta il messaggio, e `genera.py` non si fa partire da un altro script; `aggiungi-articolo.py` e `aggiungi-opera.py` lo lanciano da sé e si usano solo per un articolo o un'opera veri. `aggiungi-opera.py` inserisce una nuova opera
   (anche con più viste, `--viste`); `estrai.py` e `catalogo.py` servirono solo all'importazione
   iniziale e **non vanno rilanciati** (catalogo.py si rifiuta da solo, per non perdere le opere
   aggiunte dopo). `controlla-link.py` è il controllo dei link del check del lunedì: percorre il sito
