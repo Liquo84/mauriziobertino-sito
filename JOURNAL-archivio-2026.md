@@ -1,9 +1,48 @@
 # JOURNAL — Sito Maurizio Bertino — archivio 2026
 
-Lezioni controllate contro il CLAUDE.md il 08/10/2026, il 29/10/2026, il 03/11/2026, l'11/11/2026 e il 30/11/2026.
+Lezioni controllate contro il CLAUDE.md il 08/10/2026, il 29/10/2026, il 03/11/2026, l'11/11/2026, il 30/11/2026 e il 28/12/2026.
 
 Voci spostate intatte dal `JOURNAL.md`: nella manutenzione dell'08/10/2026 (chiesta da Davide) quelle
-dal 17/09 all'avvio di agosto, in quella del 29/10/2026 quelle dall'08/10 al 22/09, in quella del 03/11/2026 il check del 28/10 e quello del 20/10, in quella dell'11/11/2026 le altre quattro voci del 28/10, in quella del 30/11/2026 le voci del 03/11 e del 29/10. Le voci recenti, lo Stato e le questioni aperte stanno nel `JOURNAL.md`.
+dal 17/09 all'avvio di agosto, in quella del 29/10/2026 quelle dall'08/10 al 22/09, in quella del 03/11/2026 il check del 28/10 e quello del 20/10, in quella dell'11/11/2026 le altre quattro voci del 28/10, in quella del 30/11/2026 le voci del 03/11 e del 29/10, in quella del 28/12/2026 la voce dell'11/11. Le voci recenti, lo Stato e le questioni aperte stanno nel `JOURNAL.md`.
+
+---
+
+## 11/11 — Check del lunedì 09/11 saltato, recuperato il mercoledì: tutto a posto, consuntivo in calendario
+
+**Cosa.** Il check di lunedì 09/11 è saltato; recuperato oggi da una sessione aperta dalla direzione.
+Sito: ultimo workflow verde il 03/11; il commit del 07/11 (appunto ElevenLabs) era rimasto da caricare.
+Certificato valido fino al 16/12; `http`, `www` e il vecchio indirizzo GitHub rimandano con un 301.
+`_backup-wp/controlla-link.py` alle 09:24: 17 pagine, 121 risorse, 4 link esterni, nessuno non a posto,
+gli stessi numeri del 03/11. Online la mail dei Contatti è quella di Davide e il visore ha
+«Sei interessato all’acquisto?». Il vecchio `mauriziobertino.com` è ancora in «redemptionPeriod» (whois).
+**Social, da sloggato (09:22-09:26).** Instagram 44 post, follower 153 (fermi). *Sole al mattino* è uscito
+il 5/11 alle 10:00 (09:00 UTC sul post), 0 commenti. Facebook 166 follower (fermi), in cima *Sole al
+mattino*, «Giovedì 5 novembre 2026 alle ore 10:00», 4 reazioni.
+**Da Maurizio.** Nella chat «Liquoo 🏹» dopo il 28/10 solo lavoro SE2.
+**Perché un evento per il consuntivo.** Il 23/11 in calendario c'era solo il check ricorrente; i blocchi 1 e 2
+avevano un evento loro con gli screenshot da preparare prima (`CLAUDE.md`: il consuntivo si mette in
+calendario prima del blocco successivo). Creato «Maurizio Bertino — consuntivo blocco 3 social +
+preparazione blocco 4», 23/11 17:00-18:00, con le domande del blocco 3 e le due scelte già fatte per il blocco 4.
+**Messaggio per Maurizio.** Preparato e mostrato a Davide per intero: aggiornamento sul sito e sulle uscite,
+più le domande delle questioni aperte (tre di «Pittura di fantasia», «Questa per la schermata?», il parere sul reel).
+Lo manda Davide.
+**Le risposte di Davide.** Su «inventati dal nulla» vale anche per le nature morte e per *Lo Sguardo della
+Tigre*: «SI». Sono già sotto «Pittura di fantasia», sul sito non cambia niente. Sul reel: «questo glielo
+chiedo». Su «Questa per la schermata?»: «Ok immagino sia quello che mi ha chiesto», cioè la foto di lui che
+dipinge in home. Su *Mah-to-toh-pa* e *Gesta Dimenticate* «Scusa?»: spiegate in chat,
+messaggio rifatto con la sola domanda sulla tecnica di *Gesta Dimenticate* più quelle sul reel.
+Poi «1. a 2. in download, vedi tu dove metterla 3. a».
+**Mah-to-toh-pa fra i Nativi (1. a).** Nel catalogo passa da `pittura` a `nativi`, subito dopo il bassorilievo
+*Mato-Tope (capo Mandan)*, che ritrae lo stesso capo. Sotto «Pittura di fantasia» non resta il pezzo ripreso da Bodmer.
+**La foto di Maurizio al cavalletto in home.** In Download c'era `PHOTO-2026-09-25-14-27-33.jpg`: Maurizio col
+pennello in mano davanti a *Vite in pericolo (covid)* (il falco con la lepre). L'originale è in `immagini/` come
+`maurizio-al-lavoro-su-vite-in-pericolo.jpg` (repository privato, commit 01b7ef7). Dove metterla l'ha lasciato a me:
+nel riquadro «In breve» della home, al posto della foto al lavoro sul gufo. **Perché lì e non in cima.** Il
+riquadro è già il posto di «Maurizio al lavoro», e la copertina in cima resta un quadro. La foto del gufo
+(`5d44b1d0…`) non compare più sul sito ma il file resta in `sito/img`; l'altra foto col gufo resta in biografia.
+Didascalia sullo stesso modello di prima: «Maurizio Bertino al lavoro su “Vite in pericolo (covid)”», col titolo intero.
+Verificato in anteprima a 1280×800 e 375×812: niente sborda.
+**Messaggio per Maurizio (3. a).** Lo manda Davide così com'è.
 
 ---
 

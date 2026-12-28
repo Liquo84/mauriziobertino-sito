@@ -41,7 +41,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   (stanno negli originali, repository privato).
 - `LEGGIMI.md` — guida per Maurizio. `design-blog-diario-2026-11-16.md` — design corto del blog «Diario» (16/11), approvato da Davide il 16/11 (commit 1625306).
 - `ANTEPRIMA.md` — i passi per vedere il sito in anteprima prima di caricare una modifica.
-- `JOURNAL.md` — diario di lavoro; le voci fino al 03/11/2026 (tutte) stanno in `JOURNAL-archivio-2026.md`.
+- `JOURNAL.md` — diario di lavoro; le voci fino all'11/11/2026 (tutte) stanno in `JOURNAL-archivio-2026.md`.
 - **File nuovi:** Le foto nuove di un'opera vanno in `immagini/` con un nome che dice l'opera (`cavallo-rampante-fronte.jpg`). Se non è ancora chiaro a quale opera appartengono, passano da `immagini/da-catalogare/`. Quelle mandate su WhatsApp si rinominano quando entrano. I nomi `img_…` di WordPress restano come sono. I documenti del sito vanno in `documenti/` come `AAAA-MM-GG <tipo> <fornitore> <numero>.pdf`.
 
 ## Come lavoriamo qui
@@ -57,9 +57,8 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   quelle incomplete del PDF, e si guarda a quale foto risponde ogni messaggio. Nel dubbio si chiede
   a Davide con le foto affiancate. Un abbinamento già applicato resta una lettura nostra, non una
   frase di Maurizio: se un messaggio o una foto nuova non torna, si rimette in discussione prima
-  l'abbinamento e poi il dato nuovo. Regola del 29/09, dopo il viale autunnale abbinato al quadro sbagliato.
-- **Le foto delle opere si ritagliano sulla tela**: niente cornice, niente muro, prospettiva
-  raddrizzata sui quattro angoli. È la convenzione di tutto il catalogo.
+  l'abbinamento e poi il dato nuovo (29/09).
+- **Le foto delle opere si ritagliano sulla tela**: niente cornice, niente muro, prospettiva raddrizzata sui quattro angoli. È la convenzione di tutto il catalogo.
 - **Le modifiche al sito si caricano su GitHub senza chiedere**, purché siano state verificate
   prima: pagine rigenerate con `genera.py` e controllo che nulla sbordi né a 1280 né a 375px.
   **Prima di caricare una modifica al sito si legge `ANTEPRIMA.md`**: il pannello del browser non legge
@@ -73,10 +72,8 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   un numero, blocco `📐` e `📩 Per info e acquisto`). Mai didascalie da museo in terza persona.
   Regola del 01/09.
 - **Nella regia al copywriter (post, reel) un oggetto della foto si nomina solo se si riconosce di sicuro**;
-  nel dubbio si descrive per forma e colore. 28/10, due volte: «masseria» per un edificio che può essere
-  una chiesa di campagna, «noci o castagne» per quelli che Maurizio chiama pomodori. **Prima di mandare a Davide per l'ok un post o un articolo già scritto** (il piano di un blocco preparato in un'altra sessione, anche quando la richiesta è solo «rileggili»), le frasi che dicono cosa si vede si rileggono sui ritagli ingranditi della foto (`magick <foto> -crop 2x2@`, più un ritaglio per ogni scritta), come al passo 7 della skill copywriter: per prime quelle con «non», «solo», «da solo», «tutti», e ogni posizione («sul bordo», «a destra»). Il catalogo controlla misure e anni, non la foto (21/12: «da solo» e «sul bordo di questo tondo», approvati con «609. a» e corretti dopo).
-- **Restano da confermare volta per volta**, e non si fanno mai di iniziativa: cancellare
-  contenuti, toccare il dominio, scrivere a Maurizio, pubblicare sui social a suo nome.
+  nel dubbio si descrive per forma e colore (casi del 28/10 nel file di esempi). **Prima di mandare a Davide per l'ok un post o un articolo già scritto** (il piano di un blocco preparato in un'altra sessione, anche quando la richiesta è solo «rileggili»), le frasi che dicono cosa si vede si rileggono sui ritagli ingranditi della foto (`magick <foto> -crop 2x2@`, più un ritaglio per ogni scritta), come al passo 7 della skill copywriter: per prime quelle con «non», «solo», «da solo», «tutti», e ogni posizione («sul bordo», «a destra»). Il catalogo controlla misure e anni, non la foto.
+- **Restano da confermare volta per volta**, e non si fanno mai di iniziativa: cancellare contenuti, toccare il dominio, scrivere a Maurizio, pubblicare sui social a suo nome.
 - **Sui social Claude non pubblica né programma senza l'ok di Davide su quel testo** (Davide, 22/12:
   «617. b»). Il 21/12 l'ok riferito dalla principale («609. a», «Sì, tutti e tre: li programmiamo noi»)
   non è bastato: il controllo automatico ha fermato il clic «Programma», e quel clic non si rifà. In quel
@@ -85,8 +82,7 @@ Il sito pubblica con un workflow di Actions (`.github/workflows/pubblica.yml`), 
   **Le didascalie social non passano da Maurizio, le approva Davide** (01/09): la
   regola dei testi concordati con Maurizio vale per i testi del sito. Con Maurizio si verificano solo
   le frasi segnate «da confermare» nel piano, e le verifica Davide (30/08).
-- **Il consuntivo di ogni blocco social si mette in calendario prima del blocco successivo**, il
-  lunedì prima: si leggono i numeri e si prepara il blocco nuovo (01/09).
+- **Il consuntivo di ogni blocco social si mette in calendario prima del blocco successivo**, il lunedì prima: si leggono i numeri e si prepara il blocco nuovo (01/09).
 - **I dati social si leggono così:** per Instagram si lancia `python3 -u ~/Desktop/Direzione/piattaforma/social/leggi_pagina.py maurizio`
   (sola lettura) e si apre il `.md` che scrive in `~/Desktop/Direzione/dati/social/maurizio/`: profilo, e post e reel degli ultimi 90 giorni.
   Storie e pagina Facebook si leggono in Meta Business Suite (Insight → Contenuti), nel Chrome collegato, in sola lettura

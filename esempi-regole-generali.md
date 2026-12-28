@@ -13,3 +13,9 @@ I casi datati che hanno fatto nascere o precisare le regole del CLAUDE.md genera
 ## Regola 13 — Nomi dei file: si capisce cosa c'è senza aprirlo.
 
 - 03/11, sito di Maurizio: controllo dei link riscritto il 20/10, il 28/10 e il 03/11, «non è stato salvato nel progetto: ne scrivo uno nella scratchpad», e i conteggi delle settimane non confrontabili; 30/09, SE2: generatore dei DDT; 17/09, Lay-Momentum-Shires: costruttore del dossier
+
+## Regole del CLAUDE.md del sito (casi spostati da lì il 28/12/2026)
+
+- Abbinare un'opera indicata a parole (29/09): il viale autunnale era stato abbinato al quadro sbagliato.
+- Oggetti della foto nella regia al copywriter (28/10, due volte): «masseria» per un edificio che può essere una chiesa di campagna, «noci o castagne» per quelli che Maurizio chiama pomodori.
+- Rilettura sui ritagli ingranditi (21/12): «da solo» e «sul bordo di questo tondo», approvati con «609. a» e corretti dopo.

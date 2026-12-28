@@ -40,7 +40,8 @@ del cavallo e le due tracce audio del vecchio sito. I numeri di Business Suite s
 
 ## Questioni aperte
 
-- [ ] **Blog «Diario»: articoli sulle opere già pubblicate** — dal 25/11 online gli articoli sulla mazza con testa in pietra e sulle opere 14-16 del blocco 4; *Terre rosse* è online dal 26/11. Restano, quando c'è tempo, le opere già pubblicate e un articolo per ogni opera dei prossimi blocchi (Davide, 25/11, «82. B»). Criterio per riparlarne: due giovedì di fila senza articolo. Sono 16 dal 28/12. *L'alba sulla palude* (31/12) e *Testa indiano* (07/01), approvati da Davide («articoli ok», 21/12, riferito dalla principale), stanno in `articoli-pronti/` e si lanciano il loro giorno coi comandi della voce del 21/12. **Il filtro Pittura / Scultura / Nativi d'America (design approvato, dal 16° articolo) è scritto ma non pubblicato né provato:** il 28/12 `cc-plugin-privacy` ha rifiutato il comando che rigenerava il sito, e le modifiche (`genera.py`, `_catalogo.json`, `sito.js`, `stile.css`) sono in `git stash` («Filtro del Diario, non provato (28/12)»), fuori dalla pubblicazione del 31/12.
+- [ ] **Blog «Diario»: articoli sulle opere già pubblicate** — dal 25/11 online gli articoli sulla mazza con testa in pietra e sulle opere 14-16 del blocco 4; *Terre rosse* è online dal 26/11. Restano, quando c'è tempo, le opere già pubblicate e un articolo per ogni opera dei prossimi blocchi (Davide, 25/11, «82. B»). Criterio per riparlarne: due giovedì di fila senza articolo. Sono 16 dal 28/12. *L'alba sulla palude* (31/12) e *Testa indiano* (07/01), approvati da Davide («articoli ok», 21/12, riferito dalla principale), stanno in `articoli-pronti/` e si lanciano il loro giorno coi comandi della voce del 21/12.
+- [ ] **Filtro del Diario (Pittura / Scultura / Nativi d'America): scritto, non pubblicato** — il design approvato il 16/11 lo prevede dal 16° articolo, online dal 28/12. **Manca la rigenerazione del sito:** il 28/12 `cc-plugin-privacy` ha rifiutato il comando che lanciava `genera.py`, e l'eccezione di `~/.claude/CLAUDE.md`, regola 9, copre le modifiche con Read ed Edit, non la generazione. Poi mancano la prova a 1280 e 375 px, il controllo che nelle pagine generate non ci sia l'indirizzo personale di Davide, push e pagina pubblica. **Si recupera** con `git stash list` (voce «Filtro del Diario, non provato (28/12)») e `git stash pop` (tocca `genera.py`, `_catalogo.json`, `sito.js`, `stile.css`). Anche il comando dell'articolo del 31/12 lancia `genera.py`: il 28/12 è passato.
 - [ ] **Reel corto di *Tempi remoti* su Facebook: esce martedì 29/12 alle 13:30, lo fa uscire Davide** — Davide ha scelto la data («586. a») e la versione corta («590. a»), riferite dalla principale il 21/12. Lo carica lui con Muse: «attualmente non ho voglia di fare tutte queste cose. Molto probabilmente userò muse per questo genere di cose, credo sia la soluzione più veloce». Video in `~/Downloads/2026-12-29 Reel Tempi remoti per Facebook - Spazio Arte Bertino.mp4`, testo per Muse già dato a Davide. Il collegamento delle pagine Facebook alle API è fermo dal 21/12. Il 28/12 risulta in programma (Business Suite, letto in sola lettura). Dal 29/12 alle 13:30 si guarda sulla pagina se è uscito. Conta perché è il reel che mancava su Facebook.
 - [ ] **Storia del 17/12 su Instagram** — su Facebook c'è una storia del 17/12 alle 10:00 (0 visualizzazioni, 5 reazioni; letta il 21/12 in Business Suite). Su Instagram non risulta nell'elenco di Business Suite e non è stata verificata altrove. Conta perché il piano la prevede il giorno di ogni post; per il blocco 5 vale lo stesso.
 - [ ] **Blocco 5 su Instagram: il 24/12 non è uscito, il 31/12 e il 07/01 non sono in programma** (letto in Business Suite il 28/12 alle 10:04). Si guarda giovedì 31/12 cosa esce (voce del 28/12). Il testo del 24/12 chiude con «Buona vigilia di Natale a chi passa di qua»: un recupero richiede di togliere la frase. Dopo ogni uscita si guarda sul profilo se è partita, e la storia del giorno stesso.
@@ -220,43 +221,4 @@ visualizzazioni da 30 account, 5 interazioni (3 reazioni, 1 commento, 1 condivis
 
 ---
 
-## 11/11 — Check del lunedì 09/11 saltato, recuperato il mercoledì: tutto a posto, consuntivo in calendario
-
-**Cosa.** Il check di lunedì 09/11 è saltato; recuperato oggi da una sessione aperta dalla direzione.
-Sito: ultimo workflow verde il 03/11; il commit del 07/11 (appunto ElevenLabs) era rimasto da caricare.
-Certificato valido fino al 16/12; `http`, `www` e il vecchio indirizzo GitHub rimandano con un 301.
-`_backup-wp/controlla-link.py` alle 09:24: 17 pagine, 121 risorse, 4 link esterni, nessuno non a posto,
-gli stessi numeri del 03/11. Online la mail dei Contatti è quella di Davide e il visore ha
-«Sei interessato all’acquisto?». Il vecchio `mauriziobertino.com` è ancora in «redemptionPeriod» (whois).
-**Social, da sloggato (09:22-09:26).** Instagram 44 post, follower 153 (fermi). *Sole al mattino* è uscito
-il 5/11 alle 10:00 (09:00 UTC sul post), 0 commenti. Facebook 166 follower (fermi), in cima *Sole al
-mattino*, «Giovedì 5 novembre 2026 alle ore 10:00», 4 reazioni.
-**Da Maurizio.** Nella chat «Liquoo 🏹» dopo il 28/10 solo lavoro SE2.
-**Perché un evento per il consuntivo.** Il 23/11 in calendario c'era solo il check ricorrente; i blocchi 1 e 2
-avevano un evento loro con gli screenshot da preparare prima (`CLAUDE.md`: il consuntivo si mette in
-calendario prima del blocco successivo). Creato «Maurizio Bertino — consuntivo blocco 3 social +
-preparazione blocco 4», 23/11 17:00-18:00, con le domande del blocco 3 e le due scelte già fatte per il blocco 4.
-**Messaggio per Maurizio.** Preparato e mostrato a Davide per intero: aggiornamento sul sito e sulle uscite,
-più le domande delle questioni aperte (tre di «Pittura di fantasia», «Questa per la schermata?», il parere sul reel).
-Lo manda Davide.
-**Le risposte di Davide.** Su «inventati dal nulla» vale anche per le nature morte e per *Lo Sguardo della
-Tigre*: «SI». Sono già sotto «Pittura di fantasia», sul sito non cambia niente. Sul reel: «questo glielo
-chiedo». Su «Questa per la schermata?»: «Ok immagino sia quello che mi ha chiesto», cioè la foto di lui che
-dipinge in home. Su *Mah-to-toh-pa* e *Gesta Dimenticate* «Scusa?»: spiegate in chat,
-messaggio rifatto con la sola domanda sulla tecnica di *Gesta Dimenticate* più quelle sul reel.
-Poi «1. a 2. in download, vedi tu dove metterla 3. a».
-**Mah-to-toh-pa fra i Nativi (1. a).** Nel catalogo passa da `pittura` a `nativi`, subito dopo il bassorilievo
-*Mato-Tope (capo Mandan)*, che ritrae lo stesso capo. Sotto «Pittura di fantasia» non resta il pezzo ripreso da Bodmer.
-**La foto di Maurizio al cavalletto in home.** In Download c'era `PHOTO-2026-09-25-14-27-33.jpg`: Maurizio col
-pennello in mano davanti a *Vite in pericolo (covid)* (il falco con la lepre). L'originale è in `immagini/` come
-`maurizio-al-lavoro-su-vite-in-pericolo.jpg` (repository privato, commit 01b7ef7). Dove metterla l'ha lasciato a me:
-nel riquadro «In breve» della home, al posto della foto al lavoro sul gufo. **Perché lì e non in cima.** Il
-riquadro è già il posto di «Maurizio al lavoro», e la copertina in cima resta un quadro. La foto del gufo
-(`5d44b1d0…`) non compare più sul sito ma il file resta in `sito/img`; l'altra foto col gufo resta in biografia.
-Didascalia sullo stesso modello di prima: «Maurizio Bertino al lavoro su “Vite in pericolo (covid)”», col titolo intero.
-Verificato in anteprima a 1280×800 e 375×812: niente sborda.
-**Messaggio per Maurizio (3. a).** Lo manda Davide così com'è.
-
----
-
-Le voci dal 03/11/2026 in giù sono in `JOURNAL-archivio-2026.md`.
+Le voci dall'11/11/2026 in giù sono in `JOURNAL-archivio-2026.md`.
